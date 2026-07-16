@@ -1,0 +1,63 @@
+<!-- @dsCard group="Forms" name="Inputs & Forms" subtitle="Large email input / Search / Checkbox / Radio" width="880" height="640" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Inputs & Forms — Designing Your Life</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #FFFFFF; color: #212121; padding: 40px; max-width: 720px;
+  }
+  .field { margin-bottom: 32px; }
+  label.head { display: block; font-size: 12px; font-weight: 500; color: #ABB8C3; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+
+  .input-email {
+    background: #FFF8F1; color: #212121;
+    font-family: neue-haas-grotesk-display, -apple-system, sans-serif;
+    font-size: 20px; font-weight: 500; line-height: 25px;
+    padding: 16px 40px; border-radius: 32px; border: 0;
+    box-shadow: inset 2.84px 2.84px 1.42px rgba(0,0,0,0.08);
+    height: 104px; width: 100%; outline: none;
+  }
+  .input-email::placeholder { color: #ABB8C3; }
+  .input-email:focus { box-shadow: inset 2.84px 2.84px 1.42px rgba(0,0,0,0.12), 0px 0px 0px 2px #378DFF; }
+
+  .input-search {
+    background: #FFF8F1; color: #212121; font-size: 16px; font-weight: 400; line-height: 24px;
+    padding: 12px 16px; border-radius: 24px; border: 1px solid #DDDDDD;
+    height: 48px; width: 100%; outline: none;
+  }
+  .input-search::placeholder { color: #ABB8C3; }
+  .input-search:focus { border-color: #378DFF; box-shadow: 0px 0px 0px 2px rgba(55,141,255,0.1); }
+
+  .choices { display: flex; gap: 40px; align-items: center; }
+  .choice { display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 500; line-height: 24px; }
+  .box { width: 20px; height: 20px; border-radius: 4px; border: 2px solid #212121; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; }
+  .box.checked { background: #378DFF; border-color: #378DFF; }
+  .box.checked::after { content: ""; width: 10px; height: 6px; border-left: 2px solid #FFF; border-bottom: 2px solid #FFF; transform: rotate(-45deg) translate(1px, -1px); }
+  .radio { border-radius: 50%; }
+  .radio.checked::after { content: ""; width: 8px; height: 8px; border: 0; border-radius: 50%; background: #FFF; transform: none; }
+</style>
+</head>
+<body>
+  <div class="field">
+    <label class="head">Email input — large modal style (104px)</label>
+    <input class="input-email" type="email" placeholder="Enter your email address">
+  </div>
+  <div class="field">
+    <label class="head">Search input — default (48px)</label>
+    <input class="input-search" type="search" placeholder="Search resources, tools, exercises…">
+  </div>
+  <div class="field">
+    <label class="head">Checkbox & radio</label>
+    <div class="choices">
+      <span class="choice"><span class="box"></span>Unchecked</span>
+      <span class="choice"><span class="box checked"></span>Checked</span>
+      <span class="choice"><span class="box radio"></span>Radio</span>
+      <span class="choice"><span class="box radio checked"></span>Selected</span>
+    </div>
+  </div>
+</body>
+</html>

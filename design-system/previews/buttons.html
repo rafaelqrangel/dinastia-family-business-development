@@ -1,0 +1,70 @@
+<!-- @dsCard group="Buttons" name="Buttons" subtitle="Primary / Secondary / Ghost / Pill + states" width="880" height="560" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buttons — Designing Your Life</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #FFFFFF; color: #212121; padding: 40px;
+  }
+  .row { display: flex; align-items: center; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
+  .label { flex: 0 0 130px; font-size: 12px; font-weight: 500; color: #ABB8C3; text-transform: uppercase; letter-spacing: 0.05em; }
+  button { cursor: pointer; font-family: inherit; }
+
+  .btn-primary {
+    background: #212121; color: #FFFFFF; font-size: 16px; font-weight: 500; line-height: 24px;
+    padding: 16px 40px; border-radius: 16px; border: 0; height: 56px; min-width: 240px;
+  }
+  .btn-primary:hover { background: #378DFF; }
+  .btn-primary:active { background: #006BA1; }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+  .btn-primary.hover { background: #378DFF; }
+
+  .btn-secondary {
+    background: rgba(255,172,183,0.15); color: #FFACB7; font-size: 16px; font-weight: 500; line-height: 24px;
+    padding: 14px 38px; border-radius: 16px; border: 2px solid #FFACB7; height: 56px; min-width: 240px;
+  }
+  .btn-secondary:hover, .btn-secondary.hover { background: #FFACB7; color: #FFFFFF; }
+  .btn-secondary:active { background: #F78DA7; border-color: #F78DA7; color: #FFFFFF; }
+
+  .btn-ghost {
+    background: transparent; color: #212121; font-size: 16px; font-weight: 400; line-height: 24px;
+    padding: 16px 32px; border-radius: 16px; border: 1px solid #212121; height: 56px; min-width: 180px;
+  }
+  .btn-ghost:hover, .btn-ghost.hover { background: #FFF8F1; }
+  .btn-ghost:active { background: #212121; color: #FFFFFF; }
+
+  .btn-pill {
+    background: #212121; color: #FFFFFF; font-size: 16px; font-weight: 500; line-height: 24px;
+    padding: 12px 32px; border-radius: 80px; border: 0; height: 48px;
+  }
+  .btn-pill:hover, .btn-pill.hover { background: #378DFF; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <span class="label">Primary</span>
+    <button class="btn-primary">Get started</button>
+    <button class="btn-primary hover">Hover</button>
+    <button class="btn-primary" disabled>Disabled</button>
+  </div>
+  <div class="row">
+    <span class="label">Secondary</span>
+    <button class="btn-secondary">Learn more</button>
+    <button class="btn-secondary hover">Hover</button>
+  </div>
+  <div class="row">
+    <span class="label">Ghost</span>
+    <button class="btn-ghost">See details</button>
+    <button class="btn-ghost hover">Hover</button>
+  </div>
+  <div class="row">
+    <span class="label">Pill</span>
+    <button class="btn-pill">Join the workshop</button>
+    <button class="btn-pill hover">Hover</button>
+  </div>
+</body>
+</html>
