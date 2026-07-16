@@ -10,6 +10,7 @@ Empresas familiares respondem por 65% do PIB brasileiro, mas apenas 30% sobreviv
 
 ```
 CLAUDE.md                              → Diretrizes de persona e regras comportamentais para IA
+index.html                             → Landing page comercial (material de venda)
 docs/
   01-cenario-e-urgencia.md             → Dados de mercado Brasil e o Vale da Morte Geracional
   02-posicionamento-oceano-azul.md     → A categoria Family Business Development
