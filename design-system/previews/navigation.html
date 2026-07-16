@@ -1,0 +1,62 @@
+<!-- @dsCard group="Navigation" name="Navigation & Links" subtitle="Primary nav / Breadcrumb / Inline link / Link button" width="880" height="520" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Navigation & Links — Designing Your Life</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #FFFFFF; color: #212121; padding: 40px;
+  }
+  section { margin-bottom: 40px; }
+  .head { font-size: 12px; font-weight: 500; color: #ABB8C3; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; }
+
+  nav.primary { display: flex; gap: 32px; align-items: center; }
+  nav.primary a { text-decoration: none; font-size: 16px; font-weight: 400; line-height: 24px; color: rgba(33,33,33,0.8); padding-bottom: 4px; border-bottom: 2px solid transparent; }
+  nav.primary a.active { color: #212121; font-weight: 500; border-bottom-color: #212121; }
+  nav.primary a.hover { color: #378DFF; border-bottom-color: #378DFF; }
+  nav.primary a:hover { color: #378DFF; border-bottom-color: #378DFF; }
+
+  .breadcrumb { font-size: 14px; font-weight: 400; line-height: 21px; color: #ABB8C3; padding: 8px 0; }
+  .breadcrumb .sep { color: #DDDDDD; padding: 0 8px; }
+  .breadcrumb .current { color: #212121; font-weight: 500; }
+
+  .inline-link { color: #378DFF; text-decoration: none; font-size: 16px; font-weight: 400; line-height: 24px; border-bottom: 1px solid transparent; }
+  .inline-link:hover, .inline-link.hover { border-bottom-color: #378DFF; color: #006BA1; }
+  p.demo { font-size: 16px; font-weight: 400; line-height: 24px; color: rgba(33,33,33,0.8); }
+
+  .link-btn { display: inline-block; background: transparent; color: #212121; font-size: 14px; font-weight: 500; line-height: 21px; padding: 8px 12px; border-radius: 12px; border: 0; cursor: pointer; text-decoration: none; }
+  .link-btn:hover, .link-btn.hover { background: #FFF8F1; color: #378DFF; }
+</style>
+</head>
+<body>
+  <section>
+    <div class="head">Primary navigation</div>
+    <nav class="primary">
+      <a href="#" class="active">Home</a>
+      <a href="#">The Book</a>
+      <a href="#" class="hover">Workshops</a>
+      <a href="#">Resources</a>
+      <a href="#">About</a>
+    </nav>
+  </section>
+
+  <section>
+    <div class="head">Breadcrumb</div>
+    <div class="breadcrumb">Home<span class="sep">/</span>Resources<span class="sep">/</span><span class="current">Odyssey Planning</span></div>
+  </section>
+
+  <section>
+    <div class="head">Inline link</div>
+    <p class="demo">Start with the <a class="inline-link" href="#">Good Time Journal</a> and then move on to your <a class="inline-link hover" href="#">Odyssey Plans</a> (hover state shown).</p>
+  </section>
+
+  <section>
+    <div class="head">Link button</div>
+    <a class="link-btn" href="#">View all exercises</a>
+    <a class="link-btn hover" href="#">Hover state</a>
+  </section>
+</body>
+</html>

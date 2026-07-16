@@ -1,0 +1,46 @@
+<!-- @dsCard group="Cards" name="Cards & Containers" subtitle="Standard / Cream / Dark rounded / Modal" width="880" height="760" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cards & Containers — Designing Your Life</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #FFF8F1; color: #212121; padding: 40px;
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  h4 { font-family: neue-haas-grotesk-display, -apple-system, sans-serif; font-size: 20px; font-weight: 500; line-height: 25px; margin-bottom: 12px; }
+  p { font-size: 16px; font-weight: 400; line-height: 24px; color: rgba(33,33,33,0.8); }
+
+  .card { background: #FFFFFF; border-radius: 24px; padding: 32px; box-shadow: 0px 4px 12px rgba(0,0,0,0.08); }
+  .card-cream { background: #FFF8F1; border-radius: 24px; padding: 32px; border: 1px solid #DDDDDD; box-shadow: none; }
+  .card-dark { grid-column: span 2; background: #212121; color: #FFFFFF; border-radius: 80px; padding: 48px; text-align: center; }
+  .card-dark p { color: rgba(255,255,255,0.8); }
+  .modal { grid-column: span 2; background: #FFFFFF; border-radius: 16px; box-shadow: 0px 8px 32px rgba(0,0,0,0.12); padding: 48px; max-width: 640px; margin: 0 auto; position: relative; width: 100%; }
+  .modal .close { position: absolute; top: 32px; right: 32px; background: transparent; border: 0; font-size: 24px; color: #212121; cursor: pointer; line-height: 1; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card">
+      <h4>Standard card</h4>
+      <p>White surface, 24px radius, 32px padding. Elevation level 3 for floating containers.</p>
+    </div>
+    <div class="card-cream">
+      <h4>Cream variant</h4>
+      <p>Warm cream background (#FFF8F1) defines secondary zones without heavy borders.</p>
+    </div>
+    <div class="card-dark">
+      <h4>Rounded emphasis card</h4>
+      <p>Deep charcoal surface with 80px radius and 48px padding — reserved for high-emphasis moments.</p>
+    </div>
+    <div class="modal">
+      <button class="close" aria-label="Close">×</button>
+      <h4>Modal container</h4>
+      <p>640px max width, 16px radius, 48px padding, modal-level shadow. Close button pinned 32px from the top-right corner.</p>
+    </div>
+  </div>
+</body>
+</html>

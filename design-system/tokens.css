@@ -1,0 +1,72 @@
+/* Designing Your Life — Design Tokens */
+:root {
+  /* Color / Primary */
+  --dyl-pink: #FFACB7;
+  --dyl-charcoal: #212121;
+
+  /* Color / Accent */
+  --dyl-blue: #378DFF;
+  --dyl-purple: #7A00DF;
+  --dyl-rose: #F78DA7;
+  --dyl-teal: #007CBA;
+  --dyl-teal-hover: #006BA1;
+  --dyl-teal-active: #005A87;
+
+  /* Color / Neutral */
+  --dyl-white: #FFFFFF;
+  --dyl-cream: #FFF8F1;
+  --dyl-border: #DDDDDD;
+  --dyl-muted: #ABB8C3;
+  --dyl-black: #000000;
+  --dyl-text-secondary: rgba(33, 33, 33, 0.8);
+
+  /* Color / Semantic */
+  --dyl-warning: #FFB600;
+  --dyl-warning-2: #FCB900;
+  --dyl-warning-soft: #FE9A45;
+  --dyl-error: #CF2E2E;
+
+  /* Typography */
+  --dyl-font-display: neue-haas-grotesk-display, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --dyl-font-text: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --dyl-type-display: 500 128px/115.2px var(--dyl-font-display);
+  --dyl-type-h1: 500 72px/72px var(--dyl-font-display);
+  --dyl-type-h4: 500 20px/25px var(--dyl-font-display);
+  --dyl-type-body: 500 16px/24px var(--dyl-font-text);
+  --dyl-type-link: 400 16px/24px var(--dyl-font-text);
+  --dyl-type-caption: 500 14px/21px var(--dyl-font-text);
+
+  /* Spacing (base unit 8px) */
+  --dyl-space-1: 4px;
+  --dyl-space-2: 8px;
+  --dyl-space-3: 12px;
+  --dyl-space-4: 16px;
+  --dyl-space-5: 20px;
+  --dyl-space-6: 24px;
+  --dyl-space-8: 32px;
+  --dyl-space-10: 40px;
+  --dyl-space-12: 48px;
+  --dyl-space-16: 64px;
+
+  /* Radius */
+  --dyl-radius-subtle: 8px;
+  --dyl-radius-standard: 12px;
+  --dyl-radius-comfortable: 16px;
+  --dyl-radius-generous: 24px;
+  --dyl-radius-xl: 32px;
+  --dyl-radius-pill: 80px;
+  --dyl-radius-image: 10.5%;
+
+  /* Elevation */
+  --dyl-shadow-0: none;
+  --dyl-shadow-1: 0px 1px 2px rgba(0, 0, 0, 0.04);
+  --dyl-shadow-inset: inset 2.84px 2.84px 1.42px rgba(0, 0, 0, 0.08);
+  --dyl-shadow-card: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  --dyl-shadow-modal: 0px 8px 32px rgba(0, 0, 0, 0.12);
+  --dyl-shadow-hover: 0px 12px 24px rgba(0, 0, 0, 0.15);
+
+  /* Layout */
+  --dyl-container-max: 1200px;
+  --dyl-gutter: 24px;
+}

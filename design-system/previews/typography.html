@@ -1,0 +1,57 @@
+<!-- @dsCard group="Type" name="Typography" subtitle="Neue Haas Grotesk — Display & Text hierarchy" width="880" height="700" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Typography — Designing Your Life</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: neue-haas-grotesk-text, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #FFFFFF; color: #212121; padding: 40px;
+  }
+  .spec { display: flex; align-items: baseline; gap: 24px; padding: 20px 0; border-bottom: 1px solid #DDDDDD; }
+  .spec:last-child { border-bottom: none; }
+  .label { flex: 0 0 190px; font-size: 12px; line-height: 18px; color: #ABB8C3; font-weight: 500; }
+  .label b { display: block; color: #212121; font-size: 13px; }
+  .display-font { font-family: neue-haas-grotesk-display, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .t-display { font-size: 64px; font-weight: 500; line-height: 1.0; }
+  .t-h1 { font-size: 48px; font-weight: 500; line-height: 1.0; }
+  .t-h4 { font-size: 20px; font-weight: 500; line-height: 25px; }
+  .t-body { font-size: 16px; font-weight: 500; line-height: 24px; }
+  .t-link { font-size: 16px; font-weight: 400; line-height: 24px; color: #378DFF; }
+  .t-caption { font-size: 14px; font-weight: 500; line-height: 21px; }
+  .t-code { font-size: 14px; font-weight: 400; line-height: 21px; color: rgba(33,33,33,0.8); }
+</style>
+</head>
+<body>
+  <div class="spec">
+    <div class="label"><b>Display / H3</b>Display · 128px · 500 · lh 115.2px</div>
+    <div class="display-font t-display">Design your life</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Heading 1</b>Display · 72px · 500 · lh 72px</div>
+    <div class="display-font t-h1">Build what matters</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Heading 4</b>Display · 20px · 500 · lh 25px</div>
+    <div class="display-font t-h4">A well-designed life is a process, not an outcome</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Body Text</b>Text · 16px · 500 · lh 24px</div>
+    <div class="t-body">Wayfinding is the ancient art of figuring out where you are going when you don't actually know your destination.</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Body Link</b>Text · 16px · 400 · lh 24px</div>
+    <div class="t-link">Read the full chapter on prototyping your life</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Caption</b>Text · 14px · 500 · lh 21px</div>
+    <div class="t-caption">Small text and secondary information</div>
+  </div>
+  <div class="spec">
+    <div class="label"><b>Code</b>Text · 14px · 400 · lh 21px</div>
+    <div class="t-code">weight: 400 — utility text, reduced emphasis</div>
+  </div>
+</body>
+</html>
